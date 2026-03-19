@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UpsellPath Lab</title>
+    <meta
+      name="description"
+      content="UpsellPath Lab helps freelancers, agencies, and consultants turn finished work into a cleaner next-phase offer, maintenance plan, or expansion proposal."
+    />
+    <meta name="theme-color" content="#fff7e9" />
+    <meta property="og:title" content="UpsellPath Lab" />
+    <meta
+      property="og:description"
+      content="Generate project-complete follow-ups, next-step offers, and expansion messages without sounding salesy."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;700;800&family=Prata&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="halo halo-a"></div>
+    <div class="halo halo-b"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#top">
+        <span class="brand-mark">UP</span>
+        <span class="brand-copy">
+          <strong>UpsellPath Lab</strong>
+          <small>Expansion Offer Tool</small>
+        </span>
+      </a>
+
+      <nav class="topnav">
+        <a href="#presets">Presets</a>
+        <a href="#builder">Builder</a>
+        <a href="#wallet">Crypto</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Small tool service 08</p>
+          <h1>Turn finished work into the next paid move before the momentum cools.</h1>
+          <p class="lead">
+            UpsellPath Lab turns a completed project, audit, or sprint into cleaner
+            expansion emails, short next-step nudges, and phase-two offer language for
+            freelancers, agencies, and consultants.
+          </p>
+
+          <div class="hero-actions">
+            <a class="primary-button" href="#builder">Open The Builder</a>
+            <button class="secondary-button" id="sampleButton" type="button">Load Sample Expansion</button>
+          </div>
+
+          <ul class="metric-grid">
+            <li>
+              <strong>Extend</strong>
+              <span>phase two offer</span>
+            </li>
+            <li>
+              <strong>Retain</strong>
+              <span>ongoing support path</span>
+            </li>
+            <li>
+              <strong>Expand</strong>
+              <span>larger commercial scope</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-panel">
+          <p class="panel-label">What This Tool Does</p>
+          <h2>Most freelancers finish the first project and then go quiet right when the client is most likely to buy the second one.</h2>
+          <div class="panel-grid">
+            <article>
+              <h3>Frame</h3>
+              <p>Pick the post-delivery moment before you write another vague “let me know if you need anything.”</p>
+            </article>
+            <article>
+              <h3>Package</h3>
+              <p>Convert recent results into a clear phase-two, support plan, or optimization sprint.</p>
+            </article>
+            <article>
+              <h3>Close</h3>
+              <p>End with a paid next step that feels natural after delivery, not bolted on.</p>
+            </article>
+            <article>
+              <h3>Monetize</h3>
+              <p>Use the free tool to sell upsell frameworks, expansion scripts, and post-delivery offer packs.</p>
+            </article>
+          </div>
+        </aside>
+      </section>
+
+      <section class="preset-strip" id="presets">
+        <div class="section-head">
+          <p class="eyebrow">Expansion Presets</p>
+          <h2>Start from the finished-work scenario instead of improvising the second sale after the window is already fading.</h2>
+        </div>
+        <div class="preset-grid" id="presetGrid"></div>
+      </section>
+
+      <section class="builder" id="builder">
+        <div class="builder-shell">
+          <form class="controls" id="upsellForm">
+            <div class="section-head compact">
+              <p class="eyebrow">Expansion Builder</p>
+              <h2>Write the next offer while the client still remembers the value of the last one.</h2>
+            </div>
+
+            <label class="field">
+              <span>Expansion preset</span>
+              <select id="preset"></select>
+            </label>
+
+            <div class="field-grid">
+              <label class="field">
+                <span>Client type</span>
+                <select id="clientType">
+                  <option value="founder">Founder</option>
+                  <option value="marketing">Marketing team</option>
+                  <option value="agency">Agency partner</option>
+                  <option value="operator">Operator</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Completed work</span>
+                <select id="workType">
+                  <option value="audit">Audit or strategy work</option>
+                  <option value="build">Project build</option>
+                  <option value="sprint">One-off sprint</option>
+                  <option value="launch">Launch or campaign push</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="field-grid">
+              <label class="field">
+                <span>Next offer type</span>
+                <select id="offerType">
+                  <option value="phase2">Phase two</option>
+                  <option value="retainer">Monthly support</option>
+                  <option value="optimization">Optimization sprint</option>
+                  <option value="advisory">Advisory or review cadence</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Tone</span>
+                <select id="tone">
+                  <option value="calm">Calm and strategic</option>
+                  <option value="warm">Warm and helpful</option>
+                  <option value="firm">Firm and commercial</option>
+                  <option value="direct">Direct and growth-focused</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Sales pressure</span>
+              <input id="pressure" type="range" min="1" max="5" value="3" />
+              <small><strong id="pressureValue">Balanced</strong> pressure in the next-step language.</small>
+            </label>
+
+            <fieldset class="field checklist">
+              <legend>What to emphasize</legend>
+              <label><input type="checkbox" value="momentum" /> keep momentum after delivery</label>
+              <label><input type="checkbox" value="results" /> recent results or wins</label>
+              <label><input type="checkbox" value="risk" /> cost of stopping now</label>
+              <label><input type="checkbox" value="speed" /> faster next-step execution</label>
+              <label><input type="checkbox" value="continuity" /> continuity with the completed work</label>
+            </fieldset>
+
+            <label class="field">
+              <span>Context note</span>
+              <textarea
+                id="context"
+                rows="4"
+                placeholder="Optional: add the recent win, the bottleneck still open, or the next scope you want the message to point toward."
+              ></textarea>
+            </label>
+          </form>
+
+          <section class="output">
+            <div class="section-head compact">
+              <p class="eyebrow">Output</p>
+              <h2>One expansion email, one short nudge, one phase-two frame, one clean CTA.</h2>
+            </div>
+
+            <div class="message-grid">
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Expansion Email</p>
+                    <h3 id="emailTitle">Next-step offer</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="emailText" type="button">Copy</button>
+                </div>
+                <pre id="emailText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Short Nudge</p>
+                    <h3 id="dmTitle">Chat version</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="dmText" type="button">Copy</button>
+                </div>
+                <pre id="dmText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Phase-Two Frame</p>
+                    <h3 id="offerTitle">Offer language</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="offerText" type="button">Copy</button>
+                </div>
+                <pre id="offerText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Call Line</p>
+                    <h3>What to say live</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="callText" type="button">Copy</button>
+                </div>
+                <pre id="callText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Close CTA</p>
+                    <h3>Clean next step</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="ctaText" type="button">Copy</button>
+                </div>
+                <pre id="ctaText"></pre>
+              </article>
+
+              <article class="message-card accent">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Crypto Checkout</p>
+                    <h3>Premium upsell support</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="paymentText" type="button">Copy</button>
+                </div>
+                <pre id="paymentText"></pre>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="ideas">
+        <div class="section-head">
+          <p class="eyebrow">How To Sell Around It</p>
+          <h2>Use the free tool as the entry point, then sell the system behind repeat expansion revenue.</h2>
+        </div>
+        <div class="idea-grid">
+          <article>
+            <h3>Expansion Script Pack</h3>
+            <p>Build post-delivery email and DM banks for audits, builds, launches, and one-off sprints.</p>
+          </article>
+          <article>
+            <h3>Retainer Conversion Kit</h3>
+            <p>Turn finished projects into ongoing monthly support with cleaner offer language and timing.</p>
+          </article>
+          <article>
+            <h3>Revenue Review Sprint</h3>
+            <p>Audit where completed clients stall and rewrite the handoff into a second paid move.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="wallet-strip" id="wallet">
+        <div>
+          <p class="eyebrow">Wallet</p>
+          <h2>Accept global crypto settlement for expansion scripts, retainer conversion packs, or custom offer rewrites.</h2>
+        </div>
+        <div class="wallet-box">
+          <code id="walletAddress">0xB3e9568A9cbB624403743340358c85CCce130893</code>
+          <button id="copyWalletButton" type="button">Copy Wallet</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>UpsellPath Lab is a lightweight post-delivery expansion surface for global service sellers.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
